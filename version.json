@@ -1,8 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "3.9.1",
-  "apkUrl": "https://github.com/j4ggg9nfw8-beep/tvmasters-update/releases/download/v3.9.1/tvmasters-v3.9.1.apk",
-  "sha256": "",
-  "changelog": "Was neu ist:\n• Filme & Serien starten zuverlässiger (automatische Neuversuche)\n• Download pausieren, wenn er die Wiedergabe blockiert\n• Verständlichere Fehlermeldungen",
+  "versionCode": 63,
+  "versionName": "3.9.2",
+  "apkUrl": "https://github.com/j4ggg9nfw8-beep/tvmasters-update/releases/download/v3.9.2/tvmasters-v3.9.2.apk",
+  "changelog": "Neu:\n• Cache wird bei jedem App-Start automatisch geleert\n• „Cache jetzt leeren“ in den Einstellungen (mit Anzeige des freigegebenen Speichers)\n• Optional: Listen beim Start neu laden\n\nVerbesserungen:\n• Bereinigung läuft im Hintergrund, kein langsamerer Start\n• Mehr freier Speicher auf der TV-Box, flüssigere Wiedergabe\n\nLogin, Favoriten, Verlauf, Aufnahmen und Downloads bleiben erhalten.",
   "mandatory": false
 }
